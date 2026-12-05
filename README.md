@@ -1,5 +1,8 @@
 # Sincro · CitaFácil · Prototipo (MVP)
+
 [![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat&logo=netlify&logoColor=white)](https://medsincro.netlify.app/)
+
+
 Web en React para que **cualquier paciente**, aunque no esté acostumbrado a la tecnología, pueda:
 
 0. **Identificarse solo con su tarjeta sanitaria**, en su idioma (10 idiomas).
